@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --paddy-green: #1F6B3A;
+  --deep-field: #12442A;
+  --harvest-gold: #F2B01E;
+  --party-maroon: #9B1B30;
+  --rice-cream: #FAF7EE;
+  --soft-sage: #E8F1E4;
+  --soil-text: #1E1A16;
+  --stone-muted: #5E5A52;
+}
+
+@layer base {
+  html {
+    background-color: var(--rice-cream);
+    color: var(--soil-text);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--rice-cream);
+    color: var(--soil-text);
+    font-family: "Inter", "Noto Sans Tamil", system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+  }
+
+  html[lang="ta"] body {
+    font-family: "Noto Sans Tamil", "Inter", system-ui, sans-serif;
+    line-height: 1.78;
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: "Poppins", "Hind Madurai", "Noto Sans Tamil", sans-serif;
+    text-wrap: balance;
+  }
+
+  html[lang="ta"] h1,
+  html[lang="ta"] h2,
+  html[lang="ta"] h3,
+  html[lang="ta"] h4,
+  html[lang="ta"] .font-heading {
+    font-family: "Hind Madurai", "Noto Sans Tamil", "Poppins", sans-serif;
+    line-height: 1.35;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--paddy-green);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
