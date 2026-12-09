@@ -20,6 +20,7 @@ export const IMAGES = {
   agriSeedsSoil: '/src/assets/images/agri_seeds_soil_research_1796740649618.jpg',
   budgetPresentation: '/assets/aistudio/image_73984b4a.png',
   ministerGreeting: '/assets/aistudio/image_7f5a6206.png',
+  ministerAssembly: '/assets/aistudio/image_905cfa36.png',
 } as const;
 
 export interface SiteCopy {
@@ -46,6 +47,8 @@ export interface SiteCopy {
     introBody: string;
     introImageAlt: string;
     introImageCaption: string;
+    communityImageAlt: string;
+    communityImageCaption: string;
     highlightsHeading: string;
     highlightsSub: string;
     highlights: HighlightCard[];
@@ -324,6 +327,10 @@ export const SITE_CONTENT: Record<Language, SiteCopy> = {
         'Minister R. Vinoth with Chief Minister C. Joseph Vijay presenting a floral bouquet',
       introImageCaption:
         'Minister R. Vinoth with Chief Minister C. Joseph Vijay.',
+      communityImageAlt:
+        'Minister R. Vinoth wearing a green shawl addressing the Tamil Nadu Legislative Assembly',
+      communityImageCaption:
+        'Minister R. Vinoth speaking in the Tamil Nadu Legislative Assembly on agriculture and farmers’ welfare.',
       highlightsHeading: 'Key Priorities and Initiatives',
       highlightsSub: 'Core focus areas across the state portfolio and Kumbakonam constituency.',
       highlights: [
@@ -902,6 +909,10 @@ export const SITE_CONTENT: Record<Language, SiteCopy> = {
         'முதலமைச்சர் ச. ஜோசப் விஜய் அவர்களுடன் அமைச்சர் ஆர். வினோத் மலர்க்கொத்து வழங்கும் காட்சி',
       introImageCaption:
         'முதலமைச்சர் ச. ஜோசப் விஜய் அவர்களுடன் அமைச்சர் ஆர். வினோத்.',
+      communityImageAlt:
+        'பச்சைத் துண்டு அணிந்து தமிழ்நாடு சட்டமன்றப் பேரவையில் உரையாற்றும் அமைச்சர் ஆர். வினோத்',
+      communityImageCaption:
+        'தமிழ்நாடு சட்டமன்றப் பேரவையில் வேளாண்மை மற்றும் உழவர் நலன் குறித்து உரையாற்றும் அமைச்சர் ஆர். வினோத்.',
       highlightsHeading: 'முக்கியத் திட்டங்களும் முன்னுரிமைகளும்',
       highlightsSub: 'மாநில வேளாண் துறைப் பணிகள் மற்றும் கும்பகோணம் தொகுதிச் செயல்பாடுகள்.',
       highlights: [

@@ -67,7 +67,7 @@ export function HomePage({ copy, onNavigate }: HomePageProps) {
 
   return (
     <div>
-      {/* Hero Section: Full-width paddy field with ~70% Deep Field overlay */}
+      {/* Hero Section: Full-width paddy field with Deep Field overlay + Official Portrait */}
       <section className="relative isolate overflow-hidden bg-[#12442A]">
         <img
           src={IMAGES.heroPaddy}
@@ -77,52 +77,70 @@ export function HomePage({ copy, onNavigate }: HomePageProps) {
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 -z-10 bg-gradient-to-r from-[#12442A]/90 via-[#12442A]/75 to-[#12442A]/60"
+          className="absolute inset-0 -z-10 bg-gradient-to-r from-[#12442A]/92 via-[#12442A]/80 to-[#12442A]/70"
         />
 
-        <div className="mx-auto max-w-[1200px] px-4 py-20 sm:px-6 sm:py-28 lg:py-32">
-          <div className="max-w-3xl">
-            <p className="text-sm font-medium tracking-wide text-[#F2B01E] sm:text-base">
-              {copy.home.constituencyParty}
-            </p>
-            <h1 className="mt-3 font-heading text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-[56px]">
-              {copy.home.name}
-            </h1>
-            <p className="mt-3 text-lg font-medium leading-relaxed text-[#E8F1E4] sm:text-xl">
-              {copy.home.role}
-            </p>
-            <p className="mt-5 font-heading text-xl font-semibold text-[#F2B01E] sm:text-2xl">
-              {copy.home.tagline}
-            </p>
+        <div className="mx-auto max-w-[1200px] px-4 py-14 sm:px-6 sm:py-20 lg:py-24">
+          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-12">
+            <div className="lg:col-span-7">
+              <p className="text-sm font-medium tracking-wide text-[#F2B01E] sm:text-base">
+                {copy.home.constituencyParty}
+              </p>
+              <h1 className="mt-3 font-heading text-4xl font-bold leading-tight text-white sm:text-5xl lg:text-[54px]">
+                {copy.home.name}
+              </h1>
+              <p className="mt-3 text-lg font-medium leading-relaxed text-[#E8F1E4] sm:text-xl">
+                {copy.home.role}
+              </p>
+              <p className="mt-5 font-heading text-xl font-semibold text-[#F2B01E] sm:text-2xl">
+                {copy.home.tagline}
+              </p>
 
-            <div className="mt-8 flex flex-wrap items-center gap-3.5">
-              <button
-                type="button"
-                onClick={() => onNavigate('about')}
-                className="inline-flex min-h-[44px] items-center justify-center rounded-full bg-[#F2B01E] px-6 py-2.5 text-sm font-semibold text-[#12442A] transition-colors duration-200 hover:bg-white"
-              >
-                {copy.home.ctaMeet}
-              </button>
-              <button
-                type="button"
-                onClick={() => onNavigate('welfare')}
-                className="inline-flex min-h-[44px] items-center justify-center rounded-full border border-white/80 bg-transparent px-6 py-2.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-white hover:text-[#12442A]"
-              >
-                {copy.home.ctaSchemes}
-              </button>
-              <button
-                type="button"
-                onClick={() => onNavigate('contact')}
-                className="inline-flex min-h-[44px] items-center justify-center rounded-full border border-white/80 bg-transparent px-6 py-2.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-white hover:text-[#12442A]"
-              >
-                {copy.home.ctaContact}
-              </button>
+              <div className="mt-8 flex flex-wrap items-center gap-3.5">
+                <button
+                  type="button"
+                  onClick={() => onNavigate('about')}
+                  className="inline-flex min-h-[44px] items-center justify-center rounded-full bg-[#F2B01E] px-6 py-2.5 text-sm font-semibold text-[#12442A] transition-colors duration-200 hover:bg-white"
+                >
+                  {copy.home.ctaMeet}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => onNavigate('welfare')}
+                  className="inline-flex min-h-[44px] items-center justify-center rounded-full border border-white/80 bg-transparent px-6 py-2.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-white hover:text-[#12442A]"
+                >
+                  {copy.home.ctaSchemes}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => onNavigate('contact')}
+                  className="inline-flex min-h-[44px] items-center justify-center rounded-full border border-white/80 bg-transparent px-6 py-2.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-white hover:text-[#12442A]"
+                >
+                  {copy.home.ctaContact}
+                </button>
+              </div>
+            </div>
+
+            <div className="lg:col-span-5">
+              <figure className="mx-auto max-w-[420px] rounded-2xl border border-[#F2B01E]/35 bg-[#FAF7EE]/10 p-2.5 shadow-2xl backdrop-blur-xs">
+                <div className="overflow-hidden rounded-xl bg-white">
+                  <img
+                    src={IMAGES.ministerGreeting}
+                    alt={copy.home.introImageAlt}
+                    referrerPolicy="no-referrer"
+                    className="block h-auto w-full"
+                  />
+                </div>
+                <figcaption className="px-2 pt-2.5 pb-1 text-center text-xs font-medium leading-relaxed text-[#E8F1E4]">
+                  {copy.home.introImageCaption}
+                </figcaption>
+              </figure>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Section 1 (Rice Cream): Intro + Official Photo */}
+      {/* Section 1 (Rice Cream): Intro + Office Workspace Visual */}
       <section className="bg-[#FAF7EE] py-16 sm:py-20">
         <div className="mx-auto max-w-[1200px] px-4 sm:px-6">
           <Reveal>
@@ -148,14 +166,12 @@ export function HomePage({ copy, onNavigate }: HomePageProps) {
               </div>
 
               <div className="lg:col-span-6">
-                <div className="mx-auto max-w-[460px]">
-                  <FigureImage
-                    src={IMAGES.ministerGreeting}
-                    alt={copy.home.introImageAlt}
-                    caption={copy.home.introImageCaption}
-                    naturalAspect
-                  />
-                </div>
+                <FigureImage
+                  src={IMAGES.ministerAssembly}
+                  alt={copy.home.communityImageAlt}
+                  caption={copy.home.communityImageCaption}
+                  naturalAspect
+                />
               </div>
             </div>
           </Reveal>
